@@ -1,4 +1,4 @@
-# MellowMonoRepo
+# Mellow
 
 Sistema de punto de venta (POS) compuesto por una API REST y una aplicación Android nativa. Diseñado para gestión de inventario, ventas y clientes en comercios de retail.
 
